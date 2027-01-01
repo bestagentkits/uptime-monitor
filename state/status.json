@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2027-01-01T06:22:40.114Z",
+  "updatedAt": "2027-01-01T06:38:08.447Z",
   "targets": {
     "agentkit-prod": {
-      "status": "degraded",
+      "status": "up",
       "http": 200,
-      "latencyMs": 2075,
+      "latencyMs": 803,
       "error": null,
-      "checkedAt": "2027-01-01T06:22:39.904Z"
+      "checkedAt": "2027-01-01T06:38:08.214Z"
     },
     "agentkit-staging": {
       "status": "up",
       "http": 200,
-      "latencyMs": 1054,
+      "latencyMs": 1157,
       "error": null,
-      "checkedAt": "2027-01-01T06:22:39.904Z"
+      "checkedAt": "2027-01-01T06:38:08.214Z"
     },
     "docs-claudekit": {
       "status": "up",
       "http": 200,
-      "latencyMs": 682,
+      "latencyMs": 767,
       "error": null,
-      "checkedAt": "2027-01-01T06:22:39.904Z"
+      "checkedAt": "2027-01-01T06:38:08.214Z"
     },
     "docs-agentkit": {
       "status": "up",
       "http": 200,
-      "latencyMs": 290,
+      "latencyMs": 521,
       "error": null,
-      "checkedAt": "2027-01-01T06:22:39.904Z"
+      "checkedAt": "2027-01-01T06:38:08.214Z"
     }
   }
 }
